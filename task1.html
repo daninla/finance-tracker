@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор заощаджень</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #f2f4f7; color: #1d2433; margin: 0; padding: 24px; }
+    main { max-width: 420px; margin: 0 auto; background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 2px 12px rgb(0 0 0 / 8%); }
+    h1 { font-size: 1.4rem; margin-top: 0; }
+    form { display: grid; gap: 8px; }
+    input, select, button { font: inherit; padding: 10px; border: 1px solid #c8ceda; border-radius: 8px; }
+    button { margin-top: 8px; background: #2457d6; border-color: #2457d6; color: #fff; cursor: pointer; }
+    #result:empty { display: none; }
+    #result { padding: 12px; border-radius: 8px; }
+    .success { background: #e3f6e8; color: #17612f; }
+    .error { background: #fdeaea; color: #932222; }
+  </style>
+  <script src="task1.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Калькулятор заощаджень</h1>
+    <form id="budget-form">
+      <label for="income">Місячний дохід, грн</label>
+      <input id="income" type="number" min="0" step="0.01" required>
+
+      <label for="expenses">Місячні витрати, грн</label>
+      <input id="expenses" type="number" min="0" step="0.01" required>
+
+      <label for="goal">Фінансова мета</label>
+      <select id="goal">
+        <option value="vacation">Відпустка</option>
+        <option value="car">Автомобіль</option>
+        <option value="house">Житло</option>
+        <option value="education">Навчання</option>
+      </select>
+
+      <button type="submit">Розрахувати</button>
+    </form>
+    <p id="result" aria-live="polite"></p>
+  </main>
+</body>
+</html>

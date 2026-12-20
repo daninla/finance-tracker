@@ -1,0 +1,12 @@
+{
+  "name": "finance-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc && tsc --ignoreConfig --strict --target ES2022 --lib ES2022,DOM task1.ts",
+    "task2": "tsc && node task2.ts"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
